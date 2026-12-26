@@ -5,7 +5,7 @@ import "fmt"
 func main() {
 	var namaPemesan, namaBatal, menu, input string
 	var pilihSlot, durasi, maksDurasi, terisi, jumlahBatal, n int
-	var hargaPerJam, totalBayar, uangBayar, totalPendapatan = 1000000, 0.0, 0.0, 0.0
+	var hargaPerJam, totalBayar, uangBayar, totalPendapatan = 1000000.0, 0.0, 0.0, 0.0
 	var pemesan18, pemesan19, pemesan20 = "Tersedia", "Tersedia", "Tersedia"
 	var batal, validAngka, selesaiBatal bool
 	for menu != "5" {
